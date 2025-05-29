@@ -42,6 +42,7 @@ This functionality enables the user (see Figure 2) to:
 2. Select a solving method for resolving the workflow
 
 ![Find Match Functionality](https://github.com/user-attachments/assets/3014ac00-91cc-4547-9620-74776cb3a761)
+
 *Figure 2: Find Match Functionality*
 
 Once the catalog and the solving method have been selected, the user may click the `Run` button and await the completion of the computation. The result will be displayed on the corresponding dashboard (see Figure 3).
