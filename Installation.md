@@ -2,14 +2,9 @@
 
 ## Table of Contents
 
--   [Introduction](#introduction)
 -   [Installation](#installation)
     -   [Prerequisites](#prerequisites)
     -   [Installation Steps](#installation-steps)
-
-## Introduction
-
-ECCD is a tool for designing and deploying edge cloud applications. It is a web-based tool that allows users to design edge cloud applications using a graphical user interface.
 
 ## Installation
 
