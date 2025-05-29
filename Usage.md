@@ -1,3 +1,16 @@
+# How to use INSIDER
+
+## Table of Contents
+
+- [Homepage](#homepage)
+  - [The Canvas](#the-canvas)
+  - [The Button Menu](#the-button-menu)
+  - [The JSON Representation](#the-json-representation)
+- [Find Match](#find-match)
+- [Set Constraints](#set-constraints)
+- [Create and Modify Nodes](#create-and-modify-nodes)
+- [Change Icons](#change-icons)
+
 ## Homepage
 
 The software's homepage is composed of 3 main parts (as shown in Figure 1):
