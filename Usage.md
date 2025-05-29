@@ -29,7 +29,7 @@ The software's homepage is composed of 3 main parts (as shown in Figure 1):
 3. **The JSON Representation**  
    Displays the JSON representation of the workflow and allows users to modify it.
 
-![Software's Homepage](img/screenshots/home.jpg)  
+![Software's Homepage](https://github.com/user-attachments/assets/95793aa1-0960-463f-9575-45c9466c33c3)
 *Figure 1: Software's Homepage*
 
 ---
