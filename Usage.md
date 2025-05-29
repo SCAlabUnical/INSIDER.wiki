@@ -10,7 +10,7 @@
 - [Set Constraints](#set-constraints)
 - [Create and Modify Nodes](#create-and-modify-nodes)
 - [Change Icons](#change-icons)
-- [Loading Workflows)(#loading-workflows)
+- [Loading Workflows](#loading-workflows)
 
 ## Homepage
 
