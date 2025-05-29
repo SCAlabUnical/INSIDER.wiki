@@ -12,7 +12,7 @@
 The following software must be installed on your system:
 
 -   Docker (https://docs.docker.com/get-docker/)
--   Git and Github CLI\*
+-   Git and Github CLI
 
 The rest of the dependencies will be installed automatically when running the `docker-compose.yml` file.
 
