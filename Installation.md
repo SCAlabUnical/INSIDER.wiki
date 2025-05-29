@@ -45,5 +45,5 @@ The rest of the dependencies will be installed automatically when running the `d
 
     **NOTE**: the `-d` or `--detach` flag is not advised because all the logs will be sent to the background and you won't be able to see them.
 
-4. **Access the ECCD application**:
+4. **Access the INSIDER application**:
    Open your web browser and navigate to `http://localhost:3000`. This will take you to the ECCD application interface.
