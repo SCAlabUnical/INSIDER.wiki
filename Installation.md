@@ -1,5 +1,3 @@
-# Edge Cloud Continuum Designer (ECCD)
-
 ## Table of Contents
 
 -   [Installation](#installation)
