@@ -10,6 +10,7 @@
 - [Set Constraints](#set-constraints)
 - [Create and Modify Nodes](#create-and-modify-nodes)
 - [Change Icons](#change-icons)
+- [Loading Workflows)(#loading-workflows)
 
 ## Homepage
 
@@ -91,4 +92,8 @@ Each node can also have an icon that will be displayed at the center of its box.
 
 *Figure 5: Change Icon Window*
 
-## Loading Workflows (TODO)
+## Loading Workflow
+To load a new workflow it is necessary to press the `Load` button on the button menu, then using the file system, the user is able to load a workflow (in JSON format). There are three preloaded workflows in the `INSIDER/workflows` folder:
+1. Smart City
+2. Industrial IoT
+3. Drones
