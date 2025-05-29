@@ -41,12 +41,12 @@ This functionality enables the user (see Figure 2) to:
 1. Choose a service catalog among the leading cloud providers (Amazon Web Services, Microsoft Azure, Google Cloud Platform)  
 2. Select a solving method for resolving the workflow
 
-![Find Match Functionality](img/screenshots/find-match.jpg)  
+![Find Match Functionality](https://github.com/user-attachments/assets/3014ac00-91cc-4547-9620-74776cb3a761)
 *Figure 2: Find Match Functionality*
 
 Once the catalog and the solving method have been selected, the user may click the `Run` button and await the completion of the computation. The result will be displayed on the corresponding dashboard (see Figure 3).
 
-![The Results Dashboard](img/screenshots/results-dashboard.png)  
+![The Results Dashboard](https://github.com/user-attachments/assets/3083edf2-4287-4f02-9b2d-b28dea378fd9)  
 *Figure 3: The Results Dashboard*
 
 For each abstract service in the workflow, the result dashboard displays the following details:
@@ -68,7 +68,7 @@ The set constraints functionality UI (see Figure 4) allows the user to:
 3. Hover over a tag in the selection menu to display its description  
 4. Configure service parameters, which will be used to determine the optimal execution layer for the service
 
-![The Set Constraints Window](img/screenshots/set-constraints.jpg)  
+![The Set Constraints Window](https://github.com/user-attachments/assets/9ed1f682-767d-4ed3-a9b7-274406ef0f6a)
 *Figure 4: The Set Constraints Window*
 
 ---
@@ -83,5 +83,5 @@ To create a node, the user can access the dropdown menu by right-clicking on any
 
 Each node can also have an icon that will be displayed at the center of its box. This icon can be selected and changed by accessing the node's dropdown menu and selecting the `Change Icon` option. The Change Icon Window allows the user to view a preview of the icon and select the most appropriate one (see Figure 5).
 
-![Change Icon Window](img/screenshots/change-icon.jpg)  
+![Change Icon Window](https://github.com/user-attachments/assets/1a4fc9f6-2e84-4c63-8ba5-05e0f612c6b5)
 *Figure 5: Change Icon Window*
