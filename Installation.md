@@ -23,8 +23,14 @@ The rest of the dependencies will be installed automatically when running the `d
     ```bash
     git clone https://github.com/AleandroPresta/eccd-init.git
     ```
+2. **Add the OpenAI API key**:
 
-2. **Build the Docker images**:
+    Inside the `INSIDER/ecc-workflow-api-server/Dockerfile.dev` file substitute this
+    ```bash
+    ENV GPT_KEY <OpenAI_API_KEY>
+    ```
+    with your own OPENAI API key
+3. **Build the Docker images**:
 
     Navigate to the cloned repository directory and run the following command to build the Docker images:
 
@@ -34,7 +40,7 @@ The rest of the dependencies will be installed automatically when running the `d
 
     **NOTE**: the `--progress=plain` flag is used to show the build progress in plain text format, which can be helpful for debugging purposes.
 
-3. **Start the Docker containers**:
+4. **Start the Docker containers**:
    After the build is complete, you can start the Docker containers by running:
 
     ```bash
@@ -45,5 +51,5 @@ The rest of the dependencies will be installed automatically when running the `d
 
     **NOTE**: the `-d` or `--detach` flag is not advised because all the logs will be sent to the background and you won't be able to see them.
 
-4. **Access the INSIDER application**:
+5. **Access the INSIDER application**:
    Open your web browser and navigate to `http://localhost:3000`. This will take you to the INSIDER application interface.
