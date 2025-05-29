@@ -1,3 +1,4 @@
+# How to install INSIDER
 ## Table of Contents
 
 -   [Installation](#installation)
