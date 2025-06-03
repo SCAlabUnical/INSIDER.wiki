@@ -10,6 +10,7 @@ The application currently supports 3 AI Models:
 - GPT 3.5-turbo (model_id: 1)
 - GPT 4o (model_id: 2)
 - o1-mini (model_id: 3)
+
 Adding new OpenAI models is actually very simple. Adding entirely new models using other APIs is a bit more complex.
 ### Adding a new model to the frontend
 To add a new model to the frontend you need to add a new option inside the `app.js` file, in the `$scope.solvingMethods` array:
