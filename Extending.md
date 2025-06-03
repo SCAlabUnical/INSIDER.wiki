@@ -1,5 +1,5 @@
 # Extending INSIDER
-## Change the OPENAI_API_KEY
+## Changing the OPENAI_API_KEY
 Inside the `INSIDER/ecc-workflow-api-server/Dockerfile.dev` file substitute this:
 ```bash
 ENV GPT_KEY <OpenAI_API_KEY>
@@ -23,8 +23,15 @@ $scope.solvingMethods = [
     "Petri Net"
 ]
 ```
-This is also the method needed to add a new solving strategy entirely.
-
+This is also the method needed to add a new solving strategy entirely. Once this is done we need to manage what happens when we press run in the 'Find Match Modal' when the new model is selected. We do this by adding the following `if` to the `openFindMatchModal` function:
+```
+if (solvingMethod === "LLM (Your New Model)") {
+    model_id = 4; // Next available ID
+    console.log("Running LLM (Your New Model)...");
+    response = await $scope.solveWithLLM($scope.chartViewModel.data, catalogData, model_id);
+}
+```
+Once this is done the platform will automatically create a HTTP `POST` request to the server at the endpoint `/api/v1/solve/llm/{model_id}`.
 ### Adding a new model to the backend
 ## Adding an entirely new solving methodology
 ## Adding Icons
