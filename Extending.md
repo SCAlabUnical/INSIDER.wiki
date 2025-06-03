@@ -1,4 +1,17 @@
 # Extending INSIDER
+## Table of Contents
+
+- [Extending INSIDER](#extending-insider)
+  - [Changing the OPENAI_API_KEY](#changing-the-openai_api_key)
+  - [Adding new AI models](#adding-new-ai-models)
+    - [Adding a new model to the frontend](#adding-a-new-model-to-the-frontend)
+    - [Adding a new model to the backend](#adding-a-new-model-to-the-backend)
+  - [Adding an entirely new solving methodology](#adding-an-entirely-new-solving-methodology)
+  - [Adding Icons](#adding-icons)
+  - [Adding Service Tags](#adding-service-tags)
+  - [Adding Node Types](#adding-node-types)
+  - [Adding Cloud Providers](#adding-cloud-providers)
+  - [Adding Costraints](#adding-costraints)
 ## Changing the OPENAI_API_KEY
 Inside the `INSIDER/ecc-workflow-api-server/Dockerfile.dev` file substitute this:
 ```bash
@@ -86,4 +99,35 @@ def call(self, developer_text: str, user_text: str):
 ...
 ```
 ## Adding an entirely new solving methodology
+TODO
 ## Adding Icons
+To add new icons it is necessary to place the icon in the `/assets/imags/` folder of the frontend, then update the `flowchart.icons` array inside the `flowchart/flowchart_viewmodel.js`:
+```
+flowchart.icons = [
+    '../assets/images/blank.svg',
+    '../assets/images/brain.svg',
+    '../assets/images/camera.svg',
+    // ... more icons
+]
+```
+## Adding Service Tags
+To add a new tag you will need to add it to the `$scope.serviceTags` array in the `app.js`. The array is alphabetically sorted for semplicity.
+```
+$scope.serviceTags = [
+    // ... existing tags
+    "Your New Tag",
+    // ... more tags
+]
+```
+Inside the menu where the user can choose the tags, when hovering over a tag a description is displayed. To add this description to the new tag you need to update the `$scope.serviceTagsDescription`:
+```
+$scope.serviceTagsDescription = {
+    // ... existing descriptions
+    "Your New Tag": "Description of what this tag represents",
+    // ... more descriptions
+}
+Is important that the name of the tag in `serviceTags` and `serviceTagsDescription` must match.
+```
+## Adding Node Types
+## Adding Cloud Providers
+## Adding Costraints
