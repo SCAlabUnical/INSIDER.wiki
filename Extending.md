@@ -129,5 +129,49 @@ $scope.serviceTagsDescription = {
 Is important that the name of the tag in `serviceTags` and `serviceTagsDescription` must match.
 ```
 ## Adding Node Types
+The system currently allows for 4 types of node type: Device, Computation, Communication and Storage. To add a new node type you need to update the array `$scope.nodeTypes` in the `app.js` file:
+```
+$scope.nodeTypes = [
+    'Device',
+    'Computation', 
+    'Storage',
+    'Communication',
+    'Your New Type' // Add here
+]
+```
 ## Adding Cloud Providers
+To add a new Cloud Provider you need to upload the JSON catalog in `/catalogs` inside the frontend. This catalog must respect the JSON schema of the other catalogs. Otherwise, the backend won't recognize it. Once the new catalog is uploaded, add an object to the `$scope.defaultCatalogs` array:
+```
+$scope.defaultCatalogs = [
+    // ... existing catalogs
+    {
+        provider_name: "Your Cloud Provider",
+        catalog_link: "./catalogs/your_catalog.json"
+    }
+]
+```
 ## Adding Costraints
+Currently the application supports 3 constraints (`execution_time`, `power_consumption` and `network_bandwidth`) each of which can have one of 5 values (`very low`, `low`, `moderate`, `high` and `very high`). The constraints are fundamental to the process of choosing on which layer the service will be deployed. To add a new constraint the `$scope.categoricalConstraints` in the `app.js` needs to be updated:
+```
+$scope.categoricalConstraints = [
+    {
+        name: 'execution_time',
+        options: [
+            'very_low',
+            'low',
+            'moderate',
+            'high',
+            'very high'
+        ]
+    },
+        // ... other existing constraints
+    {
+        name: 'your_new_constraint',
+        options: [
+            'option1',
+            'option2',
+            'option3'
+        ]
+    },
+];
+```
