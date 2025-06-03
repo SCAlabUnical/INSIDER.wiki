@@ -34,5 +34,31 @@ if (solvingMethod === "LLM (Your New Model)") {
 ```
 Once this is done the platform will automatically create a HTTP `POST` request to the server at the endpoint `/api/v1/solve/llm/{model_id}`. Now all we need to do is add the functionality to the backend.
 ### Adding a new model to the backend
+The association between the `model_id` and what OpenAI model is used happens in the `ecc-workflow-api-server/app/api/solving_strategy/gptsolver/config.py` file:
+```
+...
+model_config: dict = {
+    "MODEL_CHOICES": {
+        1: "gpt-3.5-turbo",
+        2: "gpt-4o", 
+        3: "o1-mini"
+    },
+    ...
+}
+```
+Here, we just need to add a new option:
+```
+model_config: dict = {
+    "MODEL_CHOICES": {
+        1: "gpt-3.5-turbo",
+        2: "gpt-4o", 
+        3: "o1-mini",
+        4: "gpt-4.1" # For example if we want to add the gpt-4.1 model
+    },
+    ...
+}
+```
+
+It is important to note that the name of the model must be the actual name used by the OpenAI API, otherwise it won't work. You can find the references to the official OpenAI documentation.
 ## Adding an entirely new solving methodology
 ## Adding Icons
