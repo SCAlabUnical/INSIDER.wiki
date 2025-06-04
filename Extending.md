@@ -72,7 +72,7 @@ model_config: dict = {
 }
 ```
 
-It is important to note that the name of the model must be the actual name used by the OpenAI API, otherwise it won't work. You can find the references to the official OpenAI documentation. Some models like the `o1-mini` don't accept a temperature that is different from 1. If you intend to add a new model that doen't support a temperature that is different from 1, then you need to add this model in the `ecc-workflow-api-server/app/api/solving_strategy/gptsolver/caller.py`. Other models don't accept the `developer_text`. To support this cases you need to add the new model to a list of special cases:
+It is important to note that the name of the model must be the actual name used by the OpenAI API, otherwise it won't work. You can find the references to the official OpenAI documentation. Some models like the `o1-mini` don't accept a temperature that is different from 1. If you intend to add a new model that doesn't support a temperature that is different from 1, then you need to add this model in the `ecc-workflow-api-server/app/api/solving_strategy/gptsolver/caller.py`. Other models don't accept the `developer_text`. To support this cases you need to add the new model to a list of special cases:
 ```
 ...
 def call(self, developer_text: str, user_text: str):
@@ -126,8 +126,8 @@ $scope.serviceTagsDescription = {
     "Your New Tag": "Description of what this tag represents",
     // ... more descriptions
 }
-Is important that the name of the tag in `serviceTags` and `serviceTagsDescription` must match.
 ```
+Is important that the name of the tag in `serviceTags` and `serviceTagsDescription` must match.
 ## Adding Node Types
 The system currently allows for 4 types of node type: Device, Computation, Communication and Storage. To add a new node type you need to update the array `$scope.nodeTypes` in the `app.js` file:
 ```
