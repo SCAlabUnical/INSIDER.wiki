@@ -21,7 +21,7 @@ The rest of the dependencies will be installed automatically when running the `d
 1. **Clone this repository**:
 
     ```bash
-    git clone https://github.com/AleandroPresta/eccd-init.git
+    git clone https://github.com/SCAlabUnical/INSIDER.git
     ```
 2. **Add the OpenAI API key**:
 
@@ -47,7 +47,7 @@ The rest of the dependencies will be installed automatically when running the `d
     docker compose up
     ```
 
-    This will start the ECCD application and its dependencies.
+    This will start the INSIDER application and its dependencies.
 
     **NOTE**: the `-d` or `--detach` flag is not advised because all the logs will be sent to the background and you won't be able to see them.
 
