@@ -6,7 +6,6 @@
   - [Adding new AI models](#adding-new-ai-models)
     - [Adding a new model to the frontend](#adding-a-new-model-to-the-frontend)
     - [Adding a new model to the backend](#adding-a-new-model-to-the-backend)
-  - [Adding an entirely new solving methodology](#adding-an-entirely-new-solving-methodology)
   - [Adding Icons](#adding-icons)
   - [Adding Service Tags](#adding-service-tags)
   - [Adding Node Types](#adding-node-types)
