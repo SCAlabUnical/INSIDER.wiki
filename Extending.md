@@ -97,8 +97,6 @@ def call(self, developer_text: str, user_text: str):
     ]
 ...
 ```
-## Adding an entirely new solving methodology
-TODO
 ## Adding Icons
 To add new icons it is necessary to place the icon in the `/assets/imags/` folder of the frontend, then update the `flowchart.icons` array inside the `flowchart/flowchart_viewmodel.js`:
 ```
