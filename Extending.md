@@ -12,11 +12,10 @@
   - [Adding Cloud Providers](#adding-cloud-providers)
   - [Adding Costraints](#adding-costraints)
 ## Changing the OPENAI_API_KEY
-Inside the `INSIDER/ecc-workflow-api-server/Dockerfile.dev` file substitute this:
+Inside the `INSIDER/` folder create a `.env` file with your GPT_KEY inside of it:
 ```bash
-ENV GPT_KEY <OpenAI_API_KEY>
+GPT_KEY=<OpenAI_API_KEY>
 ```
-with your own OPENAI API key.
 ## Adding new AI models
 The application currently supports 3 AI Models:
 - GPT 3.5-turbo (model_id: 1)
